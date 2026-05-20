@@ -1,0 +1,17 @@
+services:
+  ml-model:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: diploma-ml-model
+    ports:
+      - "11434:11434"
+    environment:
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama4:scout}
+      OLLAMA_HOST: ${OLLAMA_HOST:-0.0.0.0:11434}
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+
+volumes:
+  ollama_data:

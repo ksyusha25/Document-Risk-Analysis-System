@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход | Административная панель</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-page">
+<main class="page-content auth-layout">
+  <section class="auth-card" aria-labelledby="auth-title">
+    <h1 id="auth-title" class="auth-title">Вход в административную панель</h1>
+    <form id="login-form" class="auth-form" novalidate>
+      <label class="field-label" for="login-input">Логин</label>
+      <input class="field-input" id="login-input" name="login" type="text" autocomplete="username" required>
+
+      <label class="field-label" for="password-input">Пароль</label>
+      <input class="field-input" id="password-input" name="password" type="password" autocomplete="current-password" required>
+
+      <p id="error-message" class="error-message" role="alert" aria-live="polite"></p>
+      <button class="primary-button" type="submit">Войти</button>
+    </form>
+  </section>
+</main>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
